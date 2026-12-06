@@ -155,7 +155,7 @@ University of Alexandria mapped outside of Egypt.
 
 <div style="width:100%; height:70vh;">
  <iframe
-   src="{{ '/assets/maps/Egypt Directory.html' | relative_url }}"
+   src="{{ '/assets/maps/EgyptDirectory.html' | relative_url }}"
    style="width:100%; height:100%; border:0;"
    loading="lazy">
  </iframe>
